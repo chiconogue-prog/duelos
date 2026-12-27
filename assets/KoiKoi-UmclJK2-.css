@@ -1,0 +1,1 @@
+.koikoi{--fixo: 410px}@media(max-height:700px)and (max-width:899px){.koikoi{--fixo: 388px}}@media(min-width:900px)and (min-height:521px){.koikoi{--fixo: 460px}}@media(min-aspect-ratio:4/3)and (max-height:520px){.koikoi{--fixo: calc(92px + 21dvh) }}
