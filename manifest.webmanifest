@@ -1,0 +1,10 @@
+{
+  "name": "Duelos · ZeroRake",
+  "short_name": "Duelos",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14"
+}
